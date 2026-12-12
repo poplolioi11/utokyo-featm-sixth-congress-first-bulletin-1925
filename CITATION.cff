@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "極東熱帶醫學會第六囘總會第一報（三宅文庫 559） / First Bulletin of the Sixth Congress of the Far Eastern Association of Tropical Medicine (1925) — Medical Library, The University of Tokyo",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The First Bulletin of the Sixth Congress of the Far Eastern Association of Tropical Medicine, published for the 1925 (Taisho 14) meeting in Tokyo, is a Japanese printed pre-congress document held by the Medical Library, The University of Tokyo (Miyake Collection, 559). It records the historical formation and prior congresses of the association, articles and bylaws, Japanese participation, regional representatives and secretaries, preparatory organization, fees and blank membership applications in Japanese and English. It supports research into the history of medicine, medical societies, international academic exchange and professional networks in Japan and the Asia-Pacific. The bulletin is distinct from the administrative officers directory in Miyake Collection 557.\n\nThe edition transcribes all 14 official 3940 × 3354 canvases, including 19 numbered printed pages, the cover, legible annotations and collection markings, both unfilled forms and the imprint. Source-linked JSON retains observed print columns or lines, logical paragraphs, table fields, blanks and uncertain readings. Diplomatic-order and reading-order TXT, TEI P5, annotation TSV, citation and rights documentation are included. Two independent AI-assisted source-only readings were adjudicated against the entire source image set; no full human double collation, expert review or accuracy measurement has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "Japanese Medical History",
+    "亞太醫學史",
+    "Asia-Pacific Medical History",
+    "醫學學會",
+    "Medical Societies",
+    "醫學會議",
+    "Medical Conferences",
+    "醫療行政",
+    "Medical Administration",
+    "國際學術交流",
+    "International Academic Exchange",
+    "專業網絡",
+    "Professional Networks",
+    "大正時代",
+    "Taisho Period",
+    "東京",
+    "Tokyo",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25134940",
+  "url": "https://doi.org/10.5281/zenodo.25134940"
+}

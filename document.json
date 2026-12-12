@@ -1,0 +1,5390 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "極東熱帶醫學會第六囘總會第一報（三宅文庫 559） / First Bulletin of the Sixth Congress of the Far Eastern Association of Tropical Medicine (1925) — Medical Library, The University of Tokyo",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "極東熱帶醫學會第六囘總會第一報",
+    "catalogue": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/5b784b61-4387-32a1-76a2-f5a437b015a1",
+    "manifest": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/manifest",
+    "manifest_sha256": "2e5b6b72a56e1485f5a6872c392de7b3caf717274659fdffb178e100fad91678",
+    "institution": "Medical Library, The University of Tokyo",
+    "shelfmark": "Miyake 559 (Miyake Collection)",
+    "language": "ja"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p1",
+      "label": "[1] — 封面 / Front cover",
+      "image_sha256": "d1fbfcb99d4b814a448612719fccf0da0c6fd38b6f36f4779b9a31933ee58a15",
+      "state": "reviewed",
+      "note": "Original printed cover, handwritten date amendments, and collection label retained separately.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "極東熱帶醫學會第六囘總會第一報",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "cover",
+          "source_region_bbox": [
+            112,
+            67,
+            1886,
+            2814
+          ],
+          "region": "front-cover"
+        },
+        {
+          "id": "p0001-r01-l002",
+          "text": "（大正十四年十月八日―十一月七日　於東京）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "cover",
+          "structural_note": "原印括號內日期，八日及十一月七日上有紅筆劃線；仍保留原印。",
+          "source_region_bbox": [
+            112,
+            67,
+            1886,
+            2814
+          ],
+          "region": "front-cover"
+        },
+        {
+          "id": "p0001-r01-l003",
+          "text": "十一日―同三十一日",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "structural_note": "日期原印左側褐墨手書，縱排分立；未以之取代原印。",
+          "source_region_bbox": [
+            112,
+            67,
+            1886,
+            2814
+          ],
+          "region": "front-cover"
+        },
+        {
+          "id": "p0001-r01-l004",
+          "text": "十",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "十",
+              "candidates": [
+                "十",
+                "十字改期記號"
+              ],
+              "reason": "原印八日右上方紅色短横與豎形，未能確定文字或改筆符號。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "structural_note": "紅筆小記號另記。",
+          "source_region_bbox": [
+            112,
+            67,
+            1886,
+            2814
+          ],
+          "region": "front-cover"
+        },
+        {
+          "id": "p0001-r01-l005",
+          "text": "三宅文庫 559",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "右下館藏貼籤，文字縱排、數字橫排。",
+          "source_region_bbox": [
+            112,
+            67,
+            1886,
+            2814
+          ],
+          "region": "front-cover"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p2",
+      "label": "[2] — 裏封、印頁1 / Inner cover and printed p. 1",
+      "image_sha256": "b7f1b132afe8072dd15035e50217159f6b12633c2cee491858fc08216486d849",
+      "state": "reviewed",
+      "note": "Right inner cover has collection marks, left leaf printed p. 1. Collection marks excluded from reading text.",
+      "columns": [
+        {
+          "id": "p0002-r01-l001",
+          "text": "559",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_region_bbox": [
+            1947,
+            309,
+            3603,
+            3096
+          ],
+          "region": "right-inner-cover"
+        },
+        {
+          "id": "p0002-r01-l002",
+          "text": "MA16-3",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 6,
+              "reading": "MA16-3",
+              "candidates": [
+                "MA16-3",
+                "MAI6-3"
+              ],
+              "reason": "A後窄直筆可能字母I或數字1。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_region_bbox": [
+            1947,
+            309,
+            3603,
+            3096
+          ],
+          "region": "right-inner-cover"
+        },
+        {
+          "id": "p0002-r02-l001",
+          "text": "極東熱帶醫學會",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l002",
+          "text": "The Far Eastern Association of Tropical Medicine",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l003",
+          "text": "歷史",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l004",
+          "text": "人生福祉の根本たる保健救療の途を講ずる醫學は世界共通にしてこれが進步開發は各國の間に又各人の間に意見を交換し經驗を連絡すること最も必要なり、此國際協働は重要載籍の交換と共に指導的學者の會議に待つもの甚多し、旣に千八百六十七年以後歐洲大戰迄に十七回の萬國醫學會を開催し斯學の輓推に貢獻せること顯著なるものありと雖も其會合は專ら歐洲に於てせられたるを以て東洋學者のこれに關與する處未だ甚だ多きを得ず。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "人生福祉の根本たる保健救療の途を講ずる醫學は世界共通にしてこれが進步開發は各國の間",
+            "に又各人の間に意見を交換し經驗を連絡すること最も必要なり、此國際協働は重要載籍の交換",
+            "と共に指導的學者の會議に待つもの甚多し、旣に千八百六十七年以後歐洲大戰迄に十七回の萬",
+            "國醫學會を開催し斯學の輓推に貢獻せること顯著なるものありと雖も其會合は專ら歐洲に於て",
+            "せられたるを以て東洋學者のこれに關與する處未だ甚だ多きを得ず。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l005",
+          "text": "歐洲と遠隔し民俗生活、風土氣候隨つて其健康、疾患に於て自ら特種の硏究と施設を要する我が東洋に於て國際的醫學協會なかりしが爲め醫事衞生上の國際協働に於て西洋に比して一籌を輸する狀態なりき。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "歐洲と遠隔し民俗生活、風土氣候隨つて其健康、疾患に於て自ら特種の硏究と施設を要する我",
+            "が東洋に於て國際的醫學協會なかりしが爲め醫事衞生上の國際協働に於て西洋に比して一籌を",
+            "輸する狀態なりき。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l006",
+          "text": "極東熱帶醫學會 The Far Eastern Association of Tropical Medicine は切迫せる必要と前の馬",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "structural_note": "直欄內英文旋轉排印，接頁2；本頁不跨界拼接。",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        },
+        {
+          "id": "p0002-r02-l007",
+          "text": "―（1）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            360,
+            309,
+            2010,
+            3096
+          ],
+          "folio": 1,
+          "region": "left-printed-page-1"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p3",
+      "label": "[3] — 印頁2–3 / Printed pp. 2–3",
+      "image_sha256": "eb2ce8b5438b83f017c1c2ebc9cf29bb12acc08bbe8d8944de2e09d01d101967",
+      "state": "reviewed",
+      "note": "Right printed page 2, then left printed page 3. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0003-r01-l001",
+          "text": "尼刺學術硏究所長故フリーア氏の熱心なる主唱に促されて千九百九年三月一日馬尼拉市比律賓醫學校に開催せられたる極東諸邦の醫學者協議會に胚胎し千九百十年同地に於ける第一回總會を以て成立を告げたるものにして爾來二年毎に開催せるも歐洲大戰の爲め數年間中絕したる爲め昨年迄に左記五回の總會を開けり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "尼刺學術硏究所長故フリーア氏の熱心なる主唱に促されて千九百九年三月一日馬尼拉市比律賓",
+            "醫學校に開催せられたる極東諸邦の醫學者協議會に胚胎し千九百十年同地に於ける第一回總會",
+            "を以て成立を告げたるものにして爾來二年毎に開催せるも歐洲大戰の爲め數年間中絕したる爲",
+            "め昨年迄に左記五回の總會を開けり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l002",
+          "text": "第一回　千九百十年　馬尼拉　會頭　Dr. P. C. Freer",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "table_cells": {
+            "congress_observed": "第一回",
+            "year_observed": "千九百十年",
+            "place_observed": "馬尼拉",
+            "role_observed": "會頭",
+            "name_observed": "Dr. P. C. Freer"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l003",
+          "text": "第二回　千九百十二年　香港　會頭　Dr. T. M. Atkinson",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "table_cells": {
+            "congress_observed": "第二回",
+            "year_observed": "千九百十二年",
+            "place_observed": "香港",
+            "role_observed": "會頭",
+            "name_observed": "Dr. T. M. Atkinson"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l004",
+          "text": "第三回　千九百十三年　柴昆　會頭　General Clarac",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "table_cells": {
+            "congress_observed": "第三回",
+            "year_observed": "千九百十三年",
+            "place_observed": "柴昆",
+            "role_observed": "會頭",
+            "name_observed": "General Clarac"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l005",
+          "text": "第四回　千九百二十一年　バタヴヰア　會頭　Dr. W. Th. de Vogel",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "table_cells": {
+            "congress_observed": "第四回",
+            "year_observed": "千九百二十一年",
+            "place_observed": "バタヴヰア",
+            "role_observed": "會頭",
+            "name_observed": "Dr. W. Th. de Vogel"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2",
+          "source_segments": [
+            "第四回　千九百二十一年　バタヴヰア　會頭　Dr. W. Th. de Vogel"
+          ],
+          "segment_joiner": "",
+          "structural_note": "地名ヴ下、ア上為小號ヰ（原印縮小），不現代化為ィ。"
+        },
+        {
+          "id": "p0003-r01-l006",
+          "text": "第五回　千九百二十三年　新嘉坡　會頭　Dr. A. L. Hoops",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "table_cells": {
+            "congress_observed": "第五回",
+            "year_observed": "千九百二十三年",
+            "place_observed": "新嘉坡",
+            "role_observed": "會頭",
+            "name_observed": "Dr. A. L. Hoops"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l007",
+          "text": "本會は東洋に領土及び植民地を有する各國の醫學者相會して特に東洋に於ける疾病に關する硏究及び此地方に必要なる衞生に關する協議をなすを目的とし併せて親交を訂し共働の圓滑を計る爲めに生れたるものなり。其大部分が亞熱帶及び熱帶地に屬する爲め熱帶醫學會と稱せられたるも、會合を重ぬるに隨ひ硏究討議の範圍漸く擴大し現在に於ては衞生方面の問題を主要",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "本會は東洋に領土及び植民地を有する各國の醫學者相會して特に東洋に於ける疾病に關する",
+            "硏究及び此地方に必要なる衞生に關する協議をなすを目的とし併せて親交を訂し共働の圓滑を",
+            "計る爲めに生れたるものなり。其大部分が亞熱帶及び熱帶地に屬する爲め熱帶醫學會と稱せら",
+            "れたるも、會合を重ぬるに隨ひ硏究討議の範圍漸く擴大し現在に於ては衞生方面の問題を主要"
+          ],
+          "segment_joiner": "",
+          "structural_note": "第四段文字四原欄，第三欄「其大部分」之其字開始，至最後一欄「主要」末，字右原印密列黑傍點著重；非詞間標點，原印句讀仍保留。旁點及語句延續下頁，維持印頁2頁界。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r01-l008",
+          "text": "―（2）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 2,
+          "region": "right-printed-page-2"
+        },
+        {
+          "id": "p0003-r02-l001",
+          "text": "視せらるの傾きあるも廣く醫學の全領域に亙ること改正會則に明なり。殊に第三回總會に於ては獸醫學の人類保健上必要なるを以てこれを加ふることを決定し第四回より獸醫學者の參加を見るに至れり。齒科の一般保健上重要なるを認むる今日に於て齒科學者の參同を第六回總會より直に實行せんとす。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "視せらるの傾きあるも廣く醫學の全領域に亙ること改正會則に明なり。殊に第三回總會に於て",
+            "は獸醫學の人類保健上必要なるを以てこれを加ふることを決定し第四回より獸醫學者の參加を",
+            "見るに至れり。齒科の一般保健上重要なるを認むる今日に於て齒科學者の參同を第六回總會よ",
+            "り直に實行せんとす。"
+          ],
+          "segment_joiner": "",
+          "structural_note": "承印頁2末的逐字右側黑傍點，本葉起視字延續至首欄「明なり」之り字；句末「。」是原印句讀，傍點非頓號。其後殊に無傍點。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 3,
+          "region": "left-printed-page-3"
+        },
+        {
+          "id": "p0003-r02-l002",
+          "text": "會議の領域漸く擴大すると共に參加會員の增加を來たし第四回には實に四百名第五回には五百名の盛況を見其報告討論の内容亦充實す。但し從來本會々員の主要部をなすものは各領地に駐在する衞生及び檢疫官等なりし爲め理論の硏究よりも寧ろ實地應用に就て論究せらるゝこと多きの傾きあり。從來學會の特殊の問題として討議せられ又實行上の成績を見たる主要なるものは麻刺利亞の豫防撲滅、アメーバ赤痢の診斷及治療、脚氣の豫防、結核の統計等に關するものなり。又會員の多數が政府の衞生當局者たりし爲め本會に於ける學術上討論の結果を可成り各政府に於て實行せんことを勸告するに努力し本會總會と同時に特殊の問題に關する政府代表委員の會合せられんことを希望し旣に昨年新嘉坡に於ける總會に際して脚氣委員會を開けり。同委員會の繼續會は第六回總會と同時に東京に於て行はるべし。東洋に於ける各國の海港檢疫",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "會議の領域漸く擴大すると共に參加會員の增加を來たし第四回には實に四百名第五回には五",
+            "百名の盛況を見其報告討論の内容亦充實す。但し從來本會々員の主要部をなすものは各領地に",
+            "駐在する衞生及び檢疫官等なりし爲め理論の硏究よりも寧ろ實地應用に就て論究せらるゝこと",
+            "多きの傾きあり。從來學會の特殊の問題として討議せられ又實行上の成績を見たる主要なるも",
+            "のは麻刺利亞の豫防撲滅、アメーバ赤痢の診斷及治療、脚氣の豫防、結核の統計等に關するも",
+            "のなり。又會員の多數が政府の衞生當局者たりし爲め本會に於ける學術上討論の結果を可成り",
+            "各政府に於て實行せんことを勸告するに努力し本會總會と同時に特殊の問題に關する政府代表",
+            "委員の會合せられんことを希望し旣に昨年新嘉坡に於ける總會に際して脚氣委員會を開けり。",
+            "同委員會の繼續會は第六回總會と同時に東京に於て行はるべし。東洋に於ける各國の海港檢疫"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 3,
+          "region": "left-printed-page-3",
+          "structural_note": "此段九原欄，末欄末「海港檢疫」後頁界，語句至下頁才完。"
+        },
+        {
+          "id": "p0003-r02-l003",
+          "text": "―（3）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 3,
+          "region": "left-printed-page-3"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p4",
+      "label": "[4] — 印頁4–5 / Printed pp. 4–5",
+      "image_sha256": "f53a826fd177acb793da2a9ddf243478350027c678247a5746484e57590b4947",
+      "state": "reviewed",
+      "note": "Right printed page 4, then left printed page 5. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0004-r01-l001",
+          "text": "施行上各國間に於て手續上の差異あるものを可成統一して航通上の便宜を計らんとする各國海港檢疫委員會は旣に一昨年ジャワに開催せらるべく各國政府の協定を經たるも都合により延期せられたるものにして次回の總會と同時に東京に於て行はれんことは本會の希望する處なり。此外現に國際聯盟衞生部と交涉中にして尚懸案に屬するものは極東各國の衞生技術官交換會議なり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "施行上各國間に於て手續上の差異あるものを可成統一して航通上の便宜を計らんとする各國海",
+            "港檢疫委員會は旣に一昨年ジャワに開催せらるべく各國政府の協定を經たるも都合により延期",
+            "せられたるものにして次回の總會と同時に東京に於て行はれんことは本會の希望する處なり。",
+            "此外現に國際聯盟衞生部と交涉中にして尚懸案に屬するものは極東各國の衞生技術官交換會議",
+            "なり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l002",
+          "text": "會則",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l003",
+          "text": "第一條　會名　本會ハ極東熱帶醫學會ト稱ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l004",
+          "text": "第二條　目的　本會ノ目的ハ左ノ如シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l005",
+          "text": "A　極東ニ於ケル醫學及醫術ノ進步發達ヲ促シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l006",
+          "text": "B　極東ノ醫業ノ團體ヲ一個ノ鞏固ナル機關ニ結合シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l007",
+          "text": "C　科學知識ノ發達及普及ヲ計リ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l008",
+          "text": "D　科學者間ノ親密ナル國際的交涉ヲ促進シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l009",
+          "text": "E　醫育ノ標準ヲ向上セシメ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r01-l010",
+          "text": "―（4）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 4,
+          "region": "right-printed-page-4"
+        },
+        {
+          "id": "p0004-r02-l001",
+          "text": "F　疾病ノ豫防ニ關スル輿論ヲ啓發シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l002",
+          "text": "G　科學的硏究業績ノ發表ヲナスコト是レナリ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l003",
+          "text": "第三條　構成",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l004",
+          "text": "本會ハ通常會員、准會員、名譽會員及名譽顧問ヲ以テ構成ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l005",
+          "text": "第四條　會員ノ資格",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l006",
+          "text": "一、本會通常會員ハ、自己ガ所屬スル政府ニヨリテ認可セラレタル醫師ノ資格ヲ有スルモノヲ以テス。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "一、本會通常會員ハ、自己ガ所屬スル政府ニヨリテ認可セラレタル醫師ノ資格ヲ有スルモノヲ",
+            "以テス。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l007",
+          "text": "二、本會ノ准會員ハ大會ノ開催セラルヽ國ニ於デ、Local subordinate medical qualifications（限地開業醫ノ如キ者）ヲ有スルモノヲ以テシ、本會ノ事務的會合ニ出席スルコトヲ得ズ又投票權ヲ有セズ、且ツ本會ノ出版物ニ投書スルコト能ハズ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 21,
+              "end": 22,
+              "reading": "デ",
+              "candidates": [
+                "テ"
+              ],
+              "reason": "原PNG放大於下テ右上明見兩個分離深色小筆（第一偏上，第二偏右下），疑原印濁點；形與同頁其他濁點不盡同，仍可能為印污，故暫錄デ，テ為候補。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "二、本會ノ准會員ハ大會ノ開催セラルヽ國ニ於デ、Local subordinate medical qualifications（限",
+            "地開業醫ノ如キ者）ヲ有スルモノヲ以テシ、本會ノ事務的會合ニ出席スルコトヲ得ズ又投票",
+            "權ヲ有セズ、且ツ本會ノ出版物ニ投書スルコト能ハズ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5",
+          "structural_note": "英文 Local subordinate medical qualifications 在同原直欄中旋轉排印；三原欄順序及原括號、頁面斷欄保留。"
+        },
+        {
+          "id": "p0004-r02-l008",
+          "text": "三、名譽會員ハ本會ノ所在地以外ノ國ニ於テ、醫學及科學ニ從事シ、其自己ノ職業ニ於テ樞要ナル地位ニアルモノヲ以テス。名譽會員ハ理事會ニ於テ推薦ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "三、名譽會員ハ本會ノ所在地以外ノ國ニ於テ、醫學及科學ニ從事シ、其自己ノ職業ニ於テ樞要",
+            "ナル地位ニアルモノヲ以テス。名譽會員ハ理事會ニ於テ推薦ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l009",
+          "text": "四、名譽顧問ハ何國民タルヲ問ハズ、樞要ナル代表者若シクハ極東ノ邦國ニアル顯要ナル在住",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "structural_note": "第四款在住二字後跨頁。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        },
+        {
+          "id": "p0004-r02-l010",
+          "text": "―（5）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 5,
+          "region": "left-printed-page-5"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p5",
+      "label": "[5] — 印頁6–7 / Printed pp. 6–7",
+      "image_sha256": "2eeca6c30145955297b4fa6b0d0f369f0ca98326f9e10348de19e35681727314",
+      "state": "reviewed",
+      "note": "Right printed page 6, then left printed page 7. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0005-r01-l001",
+          "text": "者ヲ以テス。而シテ醫學者タルト科學者タルトヲ問ハズ、其推薦ハ隔年毎ニ行ハルヽ大會ヲ催ス邦國ノ實行委員ニ於テ行ハレ、大會中存スルモノトス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "者ヲ以テス。而シテ醫學者タルト科學者タルトヲ問ハズ、其推薦ハ隔年毎ニ行ハルヽ大會ヲ",
+            "催ス邦國ノ實行委員ニ於テ行ハレ、大會中存スルモノトス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l002",
+          "text": "第五條　理事會",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l003",
+          "text": "上記ノ構成ヲ有スル本會ハ、理事會ニヨリテ管理セラル。其ノ構成左ノ如シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l004",
+          "text": "A　理事會員ハ會頭、總司書、極東各國ヨリ選出セラルヽ各一名ノ副會頭及ビ大會開催地ノ幹事長トヲ以テス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "A　理事會員ハ會頭、總司書、極東各國ヨリ選出セラルヽ各一名ノ副會頭及ビ大會開催地ノ",
+            "幹事長トヲ以テス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l005",
+          "text": "B　極東ノ各國政府ニヨリテ任命セラレタル代表一名",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l006",
+          "text": "C　極東ノ各國ノ私立團體ヨリノ代表一名",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l007",
+          "text": "第六條　役員",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l008",
+          "text": "本會ノ役員ハ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l009",
+          "text": "D　會頭及總司書",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l010",
+          "text": "E　極東各國ヨリ選出セラレタル副會頭",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l011",
+          "text": "F　極東各國ヨリ選出セラレタル地方會計幹事",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r01-l012",
+          "text": "―（6）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 6,
+          "region": "right-printed-page-6"
+        },
+        {
+          "id": "p0005-r02-l001",
+          "text": "第七條　事務局",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l002",
+          "text": "本會ハ常置事務局ヲ有シ、總司書之レヲ管理シ、記錄及金員ノ管理ヲナス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l003",
+          "text": "第八條　本會常置事務局ノ經費ハ、各會員隔年金貨二「ポンド」ノ會費ヲ以テ之レニ充ツ、集金ハ地方會計幹事ニヨリテ執掌セラレ以テ總司書ニ交附スルモノトス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第八條　本會常置事務局ノ經費ハ、各會員隔年金貨二「ポンド」ノ會費ヲ以テ之レニ充ツ、集金ハ",
+            "地方會計幹事ニヨリテ執掌セラレ以テ總司書ニ交附スルモノトス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l004",
+          "text": "大會ノ經費ハ其開催地ノ政府ニヨリテ支辨セラルヽモノトス。個人及醫事若シクハ他機關ノ寄附金ヲ受クルヲ得",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "大會ノ經費ハ其開催地ノ政府ニヨリテ支辨セラルヽモノトス。個人及醫事若シクハ他機關ノ",
+            "寄附金ヲ受クルヲ得"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l005",
+          "text": "第九條　本會則ノ修正",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l006",
+          "text": "（一）　本理事會ハ隔年大會時ニ於テ本會則ヲ修正スルコトヲ得、而シテ會則變更及修正案ハ大會ニ出席セル有權者ノ四分ノ三ノ協贊ヲ以テシ、其ノ修正ハ次回大會ヨリ實行シ得ルモノトス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "（一）　本理事會ハ隔年大會時ニ於テ本會則ヲ修正スルコトヲ得、而シテ會則變更及修正案ハ大",
+            "會ニ出席セル有權者ノ四分ノ三ノ協贊ヲ以テシ、其ノ修正ハ次回大會ヨリ實行シ得ルモノト",
+            "ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l007",
+          "text": "（二）　本會ハ隔年ノ大會ニ於テ出席有權會員ノ四分ノ三ノ協贊ヲ經テ其會則ノ如何ナル部分ヲモ廢棄若シクハ變更スル事ヲ得、而シテ第一決議案ノ決定後七日以内ニ召集セラレタル會合ニ於テ出席會員ノ多數決ニヨリテ認定シ得",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "（二）　本會ハ隔年ノ大會ニ於テ出席有權會員ノ四分ノ三ノ協贊ヲ經テ其會則ノ如何ナル部分ヲ",
+            "モ廢棄若シクハ變更スル事ヲ得、而シテ第一決議案ノ決定後七日以内ニ召集セラレタル會合",
+            "ニ於テ出席會員ノ多數決ニヨリテ認定シ得"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        },
+        {
+          "id": "p0005-r02-l008",
+          "text": "―（7）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 7,
+          "region": "left-printed-page-7"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p6",
+      "label": "[6] — 印頁8–9 / Printed pp. 8–9",
+      "image_sha256": "997038e02d06ffb13395e516171e3ccbd72a78eb456be70d292570424ce3fce5",
+      "state": "reviewed",
+      "note": "Right printed page 8, then left printed page 9. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0006-r01-l001",
+          "text": "細則",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l002",
+          "text": "第一章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l003",
+          "text": "第一條　本會ノ普通會員ハ會費支拂期間中會員タルノ資格ヲ有ス准會員ハ出席スル學會ノ會期中ノミ會員タルノ資格ヲ有ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第一條　本會ノ普通會員ハ會費支拂期間中會員タルノ資格ヲ有ス准會員ハ出席スル學會ノ會期",
+            "中ノミ會員タルノ資格ヲ有ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l004",
+          "text": "普通會員ノ資格ハ自己ノ居住スル國ノ本會副會頭ニ申告シテ其資格ヲ得可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l005",
+          "text": "（一）　規定ノ法式ニ依リテ書面ヲ以テ會員資格ヲ請求スルコト",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l006",
+          "text": "（二）　會員タリ得ル資格ノ充分ナル證明",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l007",
+          "text": "（三）　一度選擧セラレタル會員ハ住居ノ變更、若シクハ支部會ヨリノ脫退等ニ關セズ本會則ニ從フ間ハ會費ヲ支拂フベキモノトス。名譽會員ハ理事會ニ於テ推擧シ選擧ノ際規定セラレシ期間ダケ名譽會員タルノ資格ヲ有ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "（三）　一度選擧セラレタル會員ハ住居ノ變更、若シクハ支部會ヨリノ脫退等ニ關セズ本會則ニ",
+            "從フ間ハ會費ヲ支拂フベキモノトス。名譽會員ハ理事會ニ於テ推擧シ選擧ノ際規定セラレシ",
+            "期間ダケ名譽會員タルノ資格ヲ有ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l008",
+          "text": "第二條　總司書（General Secretary-Treasurer）ハ會員ヨリ其資格取消ノ申告ヲ公式ニ受ケタル時ニハ會員名簿ヨリ其氏名ヲ削除シ、其旨、削除ノ理由ト共ニ當人ニ通告ス可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第二條　總司書（General Secretary-Treasurer）ハ會員ヨリ其資格取消ノ申告ヲ公式ニ受ケタル時",
+            "ニハ會員名簿ヨリ其氏名ヲ削除シ、其旨、削除ノ理由ト共ニ當人ニ通告ス可シ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r01-l009",
+          "text": "―（8）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 8,
+          "region": "right-printed-page-8"
+        },
+        {
+          "id": "p0006-r02-l001",
+          "text": "第三條　一度會員タルノ資格ヲ消失シタル者ト雖モ再ビ會員タルノ資格ヲ具備スルノ證明ヲ提示シテ總司書ニ資格申請ヲ爲ス時ハ再ビ會員タルヲ得",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第三條　一度會員タルノ資格ヲ消失シタル者ト雖モ再ビ會員タルノ資格ヲ具備スルノ證明ヲ提",
+            "示シテ總司書ニ資格申請ヲ爲ス時ハ再ビ會員タルヲ得"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l002",
+          "text": "第四條　會員ニシテ定期ノ會費支拂ヲ爲サヾル者ハ會員名簿ヨリ其氏名ノ削除ヲナス事アルベシ。但シ會費ノ支拂ハ副會頭ヨリ會員ニ豫告スルモノトス。會員ニシテ支拂ヲ猶豫スル者ハ支拂ヲ完了シタル時ヲ以テ會員タルノ資格ヲ得",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第四條　會員ニシテ定期ノ會費支拂ヲ爲サヾル者ハ會員名簿ヨリ其氏名ノ削除ヲナス事アルベ",
+            "シ。但シ會費ノ支拂ハ副會頭ヨリ會員ニ豫告スルモノトス。會員ニシテ支拂ヲ猶豫スル者ハ",
+            "支拂ヲ完了シタル時ヲ以テ會員タルノ資格ヲ得"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l003",
+          "text": "第二章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l004",
+          "text": "隔年次大會ノ開催國ノ會頭ハ、副會頭及ビ支部幹事長等ト共ニ次會大會ノ爲メニ實行委員會ヲ組織スベシ、而シテ該委員ヲ增加スル事ヲ得、又必要アル場合ニハ他種ノ委員會ヲモ組織スルコトヲ得。該委員會ノ記錄ハ支部幹事長ヨリ總司書ニ提出ス可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "隔年次大會ノ開催國ノ會頭ハ、副會頭及ビ支部幹事長等ト共ニ次會大會ノ爲メニ實行委員會",
+            "ヲ組織スベシ、而シテ該委員ヲ增加スル事ヲ得、又必要アル場合ニハ他種ノ委員會ヲモ組織ス",
+            "ルコトヲ得。該委員會ノ記錄ハ支部幹事長ヨリ總司書ニ提出ス可シ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l005",
+          "text": "第三章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l006",
+          "text": "第一條　理事會ハ定期學會ノ開會ニ先ツテ開催ス可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l007",
+          "text": "第二條　本學會ノ定期會合ニ出席スル理事者ノ過半數ヲ以テ理事會ヲ招集シ得、但シ尠クトモ三名以上ノ出席ヲ要ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第二條　本學會ノ定期會合ニ出席スル理事者ノ過半數ヲ以テ理事會ヲ招集シ得、但シ尠クトモ",
+            "三名以上ノ出席ヲ要ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        },
+        {
+          "id": "p0006-r02-l008",
+          "text": "―（9）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 9,
+          "region": "left-printed-page-9"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p7",
+      "label": "[7] — 印頁10–11 / Printed pp. 10–11",
+      "image_sha256": "f5e905ca6ba0fcada7c5dd447431152dc5e8c1d5c9bb972f1aa8bbef305d9deb",
+      "state": "reviewed",
+      "note": "Right printed page 10, then left printed page 11. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0007-r01-l001",
+          "text": "第四章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l002",
+          "text": "第一條　役員ノ指名ハ關係國ヨリノ會員ニ依ツテ行ハレ定期學會ニ出席セル會員ノ多數決ニヨリテ決定ス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第一條　役員ノ指名ハ關係國ヨリノ會員ニ依ツテ行ハレ定期學會ニ出席セル會員ノ多數決ニヨ",
+            "リテ決定ス"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l003",
+          "text": "役員ノ指名竝ニ選擧ハ定期學會ノ最終日ニ於テ學事報告ノ直後ニ行フ可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l004",
+          "text": "第二條　會則及ビ細則ノ適用ヲ受クル獨立單位構成國タルノ承認ハ理事會ニ於テ決定ス可シ、但シ總司書ハ定期學會ノ中間時ニ於テハ次期大會ニ至ル迄、一時的ノ決定ヲ爲シ得可シ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第二條　會則及ビ細則ノ適用ヲ受クル獨立單位構成國タルノ承認ハ理事會ニ於テ決定ス可シ、",
+            "但シ總司書ハ定期學會ノ中間時ニ於テハ次期大會ニ至ル迄、一時的ノ決定ヲ爲シ得可シ。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l005",
+          "text": "第三條　總司書ハアラユル適當ノ手段ヲ以テ本會ノ會員ニ對シ次期學會（尠クトモ六ケ月前）ノ接近セル通告ヲ爲ス可シ。副會頭竝ニ支部幹事長ハ本件ニ關シテ協力スル所アル可シ。大會ノ開催地支部幹事長ハ會合ノ公式順序ニ就テ出版物ヲ準備ス可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第三條　總司書ハアラユル適當ノ手段ヲ以テ本會ノ會員ニ對シ次期學會（尠クトモ六ケ月前）ノ",
+            "接近セル通告ヲ爲ス可シ。副會頭竝ニ支部幹事長ハ本件ニ關シテ協力スル所アル可シ。大會",
+            "ノ開催地支部幹事長ハ會合ノ公式順序ニ就テ出版物ヲ準備ス可シ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l006",
+          "text": "第四條　支部幹事長ハ會員ノ會費ヲ徴集シテ總司書ニ送附ス可シ。而シテ該幹事長ハ學會ニ先ツコト尠クトモ一ケ月前ニ於テ自國ヨリ出席スル會員ノ名簿ト共ニ該會員ニ報告事項ノ題目ヲ總司書ニ移牒ス可シ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 17,
+              "reading": "徴",
+              "candidates": [
+                "徵"
+              ],
+              "reason": "原印放大可見山下細橫畫；徵、徴Unicode對應之細部仍難判定，兩種字形留候。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第四條　支部幹事長ハ會員ノ會費ヲ徴集シテ總司書ニ送附ス可シ。而シテ該幹事長ハ學會ニ先",
+            "ツコト尠クトモ一ケ月前ニ於テ自國ヨリ出席スル會員ノ名簿ト共ニ該會員ニ報告事項ノ題目",
+            "ヲ總司書ニ移牒ス可シ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l007",
+          "text": "第五條　總司書ハ會費ヨリナル本會ノ基金ヲ管理シ、本學會ノ各會合ニ於テ自己ノ處理セルス",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "structural_note": "末欄ス字後跨頁。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r01-l008",
+          "text": "―（10）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 10,
+          "region": "right-printed-page-10"
+        },
+        {
+          "id": "p0007-r02-l001",
+          "text": "ベテノ基金ノ報告ヲ理事會ニ提出スベシ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l002",
+          "text": "第五章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l003",
+          "text": "徽章及旗ハ本學會ノ常置事務局ニ保存シ各會合ニ於テ使用ス。會員ノ帶ブル徽章ハ各大會毎ニ考案ス可シ。而シテ之ニ附スル「リボン」ハ大會ノ開催セラルヽ國ノ國家的色調ヲ帶ブルモノヲ使用ス。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "徽章及旗ハ本學會ノ常置事務局ニ保存シ各會合ニ於テ使用ス。會員ノ帶ブル徽章ハ各大會毎",
+            "ニ考案ス可シ。而シテ之ニ附スル「リボン」ハ大會ノ開催セラルヽ國ノ國家的色調ヲ帶ブルモ",
+            "ノヲ使用ス。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l004",
+          "text": "第六章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l005",
+          "text": "第一條　上記ノ細則ハ各會合ニ出席スルスベテノ會員ノ過半數ノ贊同ニ依ツテ修正シ得、但シ修正案ハ修正案討議ノ一日前ニ提出ス可シ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第一條　上記ノ細則ハ各會合ニ出席スルスベテノ會員ノ過半數ノ贊同ニ依ツテ修正シ得、但シ",
+            "修正案ハ修正案討議ノ一日前ニ提出ス可シ。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l006",
+          "text": "第七章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l007",
+          "text": "第一條　本學會ノ第一次會合タル理事會及ビ其後ニ開カルヽ理事會ハ議事錄ヲ具ヘ尚其寫シヲ普通會員竝ニ理事會ノ決定セル他ノ者ニ提示ス可シ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第一條　本學會ノ第一次會合タル理事會及ビ其後ニ開カルヽ理事會ハ議事錄ヲ具ヘ尚其寫シヲ",
+            "普通會員竝ニ理事會ノ決定セル他ノ者ニ提示ス可シ。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l008",
+          "text": "第八章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l009",
+          "text": "第一條　本會ニ於テスル年次大會演說ノ外如何ナル講演及ビ演說ト雖モ朗讀時間二十分ヲ出ヅ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "structural_note": "頁界末詞仍未完。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        },
+        {
+          "id": "p0007-r02-l010",
+          "text": "―（11）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 11,
+          "region": "left-printed-page-11"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p8",
+      "label": "[8] — 印頁12–13 / Printed pp. 12–13",
+      "image_sha256": "0f2ffdbc5fe4b355e35461802ab2e253cbbd7187251519655ad16d29211d4b99",
+      "state": "reviewed",
+      "note": "Right printed page 12, then left printed page 13. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0008-r01-l001",
+          "text": "ベカラズ、會員ノ討論ハ一題ニ就テ各人一回ヲ限リ五分以內トス。但シ全會ノ承認アル場合ニハ此ノ限リニアラズ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "ベカラズ、會員ノ討論ハ一題ニ就テ各人一回ヲ限リ五分以內トス。但シ全會ノ承認アル場合",
+            "ニハ此ノ限リニアラズ。"
+          ],
+          "segment_joiner": "",
+          "structural_note": "前頁條款續文，本頁可見部分。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l002",
+          "text": "第二條　本會ニ於テスルスベテノ演說草稿ハ本會ノ所有トナリ演說終了後ハ幹事ノ許迄提出スベシ。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "第二條　本會ニ於テスルスベテノ演說草稿ハ本會ノ所有トナリ演說終了後ハ幹事ノ許迄提出ス",
+            "ベシ。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l003",
+          "text": "第九章",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "第九章"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l004",
+          "text": "本會ノ審議事項ハスベテ會則及細則ニ牴觸セザル限リ Robert’s Rules of Order ニ包含セラレタル標準議院法ニ則ルモノトス。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "本會ノ審議事項ハスベテ會則及細則ニ牴觸セザル限リ Robert’s Rules of Order ニ包含セラレ",
+            "タル標準議院法ニ則ルモノトス。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l005",
+          "text": "本會と日本との關係",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "本會と日本との關係"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l006",
+          "text": "日本政府は第一回總會以來これに參加し初めは二名の代表者を派遣したりしが第三回に臺灣總督府より一名を加え第四回には政府及び同總督府よりの代表者を增員せる外に民間よりも北里硏究所、南滿洲鐵道會社の代表者及び個人醫師の出席者を加へて十三名の多きに至り、第五回には更に關東都督府及び日本郵船會社の代表者を加へて十一名の出席あり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "日本政府は第一回總會以來これに參加し初めは二名の代表者を派遣したりしが第三回に臺灣",
+            "總督府より一名を加え第四回には政府及び同總督府よりの代表者を增員せる外に民間よりも北",
+            "里硏究所、南滿洲鐵道會社の代表者及び個人醫師の出席者を加へて十三名の多きに至り、第五",
+            "回には更に關東都督府及び日本郵船會社の代表者を加へて十一名の出席あり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l007",
+          "text": "第四回及び第五回の總會よりして特に日本に對する關係親密を加へ出席會員に對する敬意と",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "第四回及び第五回の總會よりして特に日本に對する關係親密を加へ出席會員に對する敬意と"
+          ],
+          "segment_joiner": "",
+          "structural_note": "句跨頁至左葉印頁13。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r01-l008",
+          "text": "―（12）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（12）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 12,
+          "region": "right-printed-page-12"
+        },
+        {
+          "id": "p0008-r02-l001",
+          "text": "優遇の表現顯著なるを見る。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "優遇の表現顯著なるを見る。"
+          ],
+          "segment_joiner": "",
+          "structural_note": "接前葉印頁12末句。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 13,
+          "region": "left-printed-page-13"
+        },
+        {
+          "id": "p0008-r02-l002",
+          "text": "爪哇に於ける第四回に於ては日本政府委員はバタヴヰア在住和蘭紳士の邸に宿泊せしめて優遇し、部會の坐長或は特別委員に推されたるもの多し、殊に參觀及び觀光に當りて上席を與へられ會頭自ら案內をなす等の特待を受けたり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "爪哇に於ける第四回に於ては日本政府委員はバタヴヰア在住和蘭紳士の邸に宿泊せしめて優",
+            "遇し、部會の坐長或は特別委員に推されたるもの多し、殊に參觀及び觀光に當りて上席を與へ",
+            "られ會頭自ら案內をなす等の特待を受けたり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 13,
+          "region": "left-printed-page-13"
+        },
+        {
+          "id": "p0008-r02-l003",
+          "text": "新嘉坡に於ける第五回に於てもあらゆる會合に於て常に最上席を與へられ。加ふるに時、宛かも我關東地方大震災の後ちなりしを以て優遇の外に更に日本に對する同情の表現最も顯著なりき我會員の宿泊は新嘉坡在住の日本紳士の私邸を以てせられ好遇至れり、理事會に於ける我代表者の意見は最も尊重せられたり。我災害に對しては總會の決議を以て本會財產より救濟金を支出せられ又會員は直ちに義捐金を募集し又新嘉坡總督は立ろに救急材料を包裝し此等の金品を本邦副會頭宮川米次に托し其歸航船を以て本邦に寄贈せられたり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "新嘉坡に於ける第五回に於てもあらゆる會合に於て常に最上席を與へられ。加ふるに時、宛",
+            "かも我關東地方大震災の後ちなりしを以て優遇の外に更に日本に對する同情の表現最も顯著な",
+            "りき我會員の宿泊は新嘉坡在住の日本紳士の私邸を以てせられ好遇至れり、理事會に於ける我",
+            "代表者の意見は最も尊重せられたり。我災害に對しては總會の決議を以て本會財產より救濟金",
+            "を支出せられ又會員は直ちに義捐金を募集し又新嘉坡總督は立ろに救急材料を包裝し此等の金",
+            "品を本邦副會頭宮川米次に托し其歸航船を以て本邦に寄贈せられたり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 13,
+          "region": "left-printed-page-13"
+        },
+        {
+          "id": "p0008-r02-l004",
+          "text": "第五回總會理事會は日本政府及醫界の希望を歡納し第六回總會を日本政府保護の下に東京に於て開催するの議を第五回總會に提出し滿場一致これを可決し尙同總會は第六回總會の會頭に北里柴三郎、副會頭に長與又郎を推擧せり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 69,
+              "end": 70,
+              "reading": "尙",
+              "candidates": [
+                "尙",
+                "尚"
+              ],
+              "reason": "原圖可決し後字上部三筆、下冂口俱可辨，舊形尙與尚細小接筆近似，暫留一軌舊形。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "第五回總會理事會は日本政府及醫界の希望を歡納し第六回總會を日本政府保護の下に東京に",
+            "於て開催するの議を第五回總會に提出し滿場一致これを可決し尙同總會は第六回總會の會頭に",
+            "北里柴三郎、副會頭に長與又郎を推擧せり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 13,
+          "region": "left-printed-page-13"
+        },
+        {
+          "id": "p0008-r02-l005",
+          "text": "―（13）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（13）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 13,
+          "region": "left-printed-page-13"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p9",
+      "label": "[9] — 印頁14–15 / Printed pp. 14–15",
+      "image_sha256": "a7dc8b3edc42d82d9de50612e80db5da257727f2dea2190fffdf49c11f7cc5c1",
+      "state": "reviewed",
+      "note": "Right printed page 14, then left printed page 15. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved. Original table cells, blank fields, and obscuring historical handwritten marks kept separately where observable.",
+      "columns": [
+        {
+          "id": "p0009-r01-l001",
+          "text": "第五回總會理事會に於ける本邦委員の努力により日本の本會に於ける代表權は從前に比して著しく增加し會頭以外左の十□となれり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 54,
+              "extent": 1,
+              "reason": "第二直欄十後一印字所在有深棕粗筆疊寫，畫面無可靠完整原字；不以表內數量推補。"
+            }
+          ],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "第五回總會理事會に於ける本邦委員の努力により日本の本會に於ける代表權は從前に比して",
+            "著しく增加し會頭以外左の十□となれり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l002",
+          "text": "□",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "正文第二欄十後被後加粗筆覆寫，另有橫筆延入相鄰直欄；未辨出獨立新字。"
+            }
+          ],
+          "marks": [],
+          "source_kind": "annotation",
+          "structural_note": "後加筆跡，與原印十後缺口不同層，不列為正文或可確認數值。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l003",
+          "text": "一獨立單位構成國",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "一獨立單位構成國"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l004",
+          "text": "副會頭 幹事長",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-heading",
+          "source_segments": [
+            "副會頭",
+            "幹事長"
+          ],
+          "segment_joiner": " ",
+          "structural_note": "First numerical column has no visible printed heading.",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14",
+          "table_cells": {
+            "first_count_unlabeled": null,
+            "vice_president_count": "副會頭",
+            "chief_secretary_count": "幹事長"
+          }
+        },
+        {
+          "id": "p0009-r01-l005",
+          "text": "日本國政府代表 一 一 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "日本國政府代表",
+            "一",
+            "一",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "designation": "日本國政府代表",
+            "first_count_unlabeled": "一",
+            "vice_president_count": "一",
+            "chief_secretary_count": "一"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l006",
+          "text": "臺灣總督府代表 一 一 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "臺灣總督府代表",
+            "一",
+            "一",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "designation": "臺灣總督府代表",
+            "first_count_unlabeled": "一",
+            "vice_president_count": "一",
+            "chief_secretary_count": "一"
+          },
+          "structural_note": "後加棕色交叉墨筆覆於末欄可見橫印線；不替換原印數字。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l007",
+          "text": "朝鮮總督府代表（新加） 一 一 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "朝鮮總督府代表（新加）",
+            "一",
+            "一",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "designation": "朝鮮總督府代表（新加）",
+            "first_count_unlabeled": "一",
+            "vice_president_count": "一",
+            "chief_secretary_count": "一"
+          },
+          "structural_note": "末欄印線與棕色雙劃墨痕重疊。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l008",
+          "text": "關東州都督府代表（新加） 一 一 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "關東州都督府代表（新加）",
+            "一",
+            "一",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "designation": "關東州都督府代表（新加）",
+            "first_count_unlabeled": "一",
+            "vice_president_count": "一",
+            "chief_secretary_count": "一"
+          },
+          "structural_note": "末欄印線與棕色雙劃墨痕重疊。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l009",
+          "text": "□",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "臺灣、朝鮮、關東州三單位幹事長印數一各有兩道後加交叉筆劃，無法確定任何新增字。"
+            }
+          ],
+          "marks": [],
+          "source_kind": "annotation",
+          "structural_note": "三處非確定文字刪劃歸附加層；印數一另維持可見原印，未改成零。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l010",
+          "text": "二私立團體",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "二私立團體"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l011",
+          "text": "北里硏究所代表 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "北里硏究所代表",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "unit_observed": "北里硏究所代表",
+            "count_observed": "一"
+          },
+          "structural_note": "單一直欄的前段私人團體名與相接數字。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l012",
+          "text": "日本郵船會社（新加） 一",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "日本郵船會社（新加）",
+            "一"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "unit_observed": "日本郵船會社（新加）",
+            "count_observed": "一"
+          },
+          "structural_note": "同一直欄後段另一私人團體，分開列，不推定前表多數值欄。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l013",
+          "text": "構成國及役員",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "構成國及役員"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l014",
+          "text": "本會を構成する國及今日迄に決定せる役員左の如し",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "本會を構成する國及今日迄に決定せる役員左の如し"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l015",
+          "text": "本會 會頭男爵 北里柴三郎",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "本會",
+            "會頭男爵",
+            "北里柴三郎"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "organization": "本會",
+            "role": "會頭男爵",
+            "name": "北里柴三郎"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l016",
+          "text": "總司書 Dr. O. Deggeller (Weltevreden Java)",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "總司書",
+            "Dr. O. Deggeller (Weltevreden Java)"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "role": "總司書",
+            "name_and_location": "Dr. O. Deggeller (Weltevreden Java)"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r01-l017",
+          "text": "―（14）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（14）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 14,
+          "region": "right-printed-page-14"
+        },
+        {
+          "id": "p0009-r02-l001",
+          "text": "構成國 副會頭 幹事長 副幹事長",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-heading",
+          "source_segments": [
+            "構成國",
+            "副會頭",
+            "幹事長",
+            "副幹事長"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "headers": [
+              "構成國",
+              "副會頭",
+              "幹事長",
+              "副幹事長"
+            ]
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l002",
+          "text": "日本 長與又郎 秦佐八郎 宮川米次",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "日本",
+            "長與又郎",
+            "秦佐八郎",
+            "宮川米次"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "日本",
+            "副會頭": "長與又郎",
+            "幹事長": "秦佐八郎",
+            "副幹事長": "宮川米次"
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l003",
+          "text": "朝鮮 志賀潔",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "朝鮮",
+            "志賀潔"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "朝鮮",
+            "副會頭": "志賀潔",
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l004",
+          "text": "臺灣 堀內次雄 橫川定",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "臺灣",
+            "堀內次雄",
+            "橫川定"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "臺灣",
+            "副會頭": "堀內次雄",
+            "幹事長": "橫川定",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l005",
+          "text": "關東州 稻葉好逸 久野寧",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "關東州",
+            "稻葉好逸",
+            "久野寧"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "關東州",
+            "副會頭": "稻葉好逸",
+            "幹事長": "久野寧",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l006",
+          "text": "墺斯太刺里亞 Dr. R. W. Cilento M. D., B. S., D. T. M. & H. Dr. A. H. Boldwin M. B., D. T. M. & H.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "墺斯太刺里亞",
+            "Dr. R. W. Cilento",
+            "M. D., B. S., D. T. M. & H.",
+            "Dr. A. H. Boldwin M. B., D. T. M. & H."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "墺斯太刺里亞",
+            "副會頭": "Dr. R. W. Cilento M. D., B. S., D. T. M. & H.",
+            "幹事長": "Dr. A. H. Boldwin M. B., D. T. M. & H.",
+            "副幹事長": null
+          },
+          "structural_note": "副會頭學位另佔左側續欄；幹事長印作 Boldwin，不正規化姓氏。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l007",
+          "text": "英領印度 Lt.-Col. S. R. Christophers, I. M. S. Lt.-Col. E. Biset, I. M. S.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "英領印度",
+            "Lt.-Col. S. R. Christophers,",
+            "I. M. S.",
+            "Lt.-Col. E. Biset, I. M. S."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "英領印度",
+            "副會頭": "Lt.-Col. S. R. Christophers, I. M. S.",
+            "幹事長": "Lt.-Col. E. Biset, I. M. S.",
+            "副幹事長": null
+          },
+          "structural_note": "副會頭末學位另佔續欄。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l008",
+          "text": "英領北ボルネオ Dr. P. A. Dingle. Dr. H. F. Conyngham.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "英領北ボルネオ",
+            "Dr. P. A. Dingle.",
+            "Dr. H. F. Conyngham."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "英領北ボルネオ",
+            "副會頭": "Dr. P. A. Dingle.",
+            "幹事長": "Dr. H. F. Conyngham.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l009",
+          "text": "セイロン",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "セイロン"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "セイロン",
+            "副會頭": null,
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "structural_note": "本國項之後原片其直欄下方未印名字，三個角色欄均留 null。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l010",
+          "text": "支那中國華民 伍連德 Dr. C. E. Lim & Dr.H. Lovett Cumming (南方支那)",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "支那中國華民",
+            "伍連德",
+            "Dr. C. E. Lim &",
+            "Dr.H. Lovett Cumming (南方支那)"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "支那中國華民",
+            "副會頭": "伍連德",
+            "幹事長": "Dr. C. E. Lim & Dr.H. Lovett Cumming (南方支那)",
+            "副幹事長": null
+          },
+          "structural_note": "地名按上端直列字序，不依現代地名改；兩名幹事長以&合寫，左續欄保持。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        },
+        {
+          "id": "p0009-r02-l011",
+          "text": "―（15）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（15）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 15,
+          "region": "left-printed-page-15"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p10",
+      "label": "[10] — 印頁16–17 / Printed pp. 16–17",
+      "image_sha256": "87e8c5011cab32c7b05fdf043dd47a1eaa143d664126628092fac2f9c46dafae",
+      "state": "reviewed",
+      "note": "Right printed page 16, then left printed page 17. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved.",
+      "columns": [
+        {
+          "id": "p0010-r01-l001",
+          "text": "キユーバ Professor W. H. Hoffmann.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "キユーバ",
+            "Professor W. H. Hoffmann."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "キユーバ",
+            "副會頭": "Professor W. H. Hoffmann.",
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l002",
+          "text": "香港",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "香港"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "香港",
+            "副會頭": null,
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "structural_note": "同欄下方無印名字，原表空格不填。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l003",
+          "text": "佛領印度支那 Dr. M. L. R. Montel. Dr. F. H. Guerin.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "佛領印度支那",
+            "Dr. M. L. R. Montel.",
+            "Dr. F. H. Guerin."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "佛領印度支那",
+            "副會頭": "Dr. M. L. R. Montel.",
+            "幹事長": "Dr. F. H. Guerin.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l004",
+          "text": "マカオ Dr. J. C. Soares.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "マカオ",
+            "Dr. J. C. Soares."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "マカオ",
+            "副會頭": "Dr. J. C. Soares.",
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l005",
+          "text": "蘭領印度 Dr. J. J. van Lonkhuyzen. Dr. O. Deggeller.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "蘭領印度",
+            "Dr. J. J. van Lonkhuyzen.",
+            "Dr. O. Deggeller."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "蘭領印度",
+            "副會頭": "Dr. J. J. van Lonkhuyzen.",
+            "幹事長": "Dr. O. Deggeller.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l006",
+          "text": "スマトラ Dr. Vervoort. Dr. Snijders.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "スマトラ",
+            "Dr. Vervoort.",
+            "Dr. Snijders."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "スマトラ",
+            "副會頭": "Dr. Vervoort.",
+            "幹事長": "Dr. Snijders.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l007",
+          "text": "比律賓 Dr. Fernando Calderon. Dr. Carmelo Reyes.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "比律賓",
+            "Dr. Fernando Calderon.",
+            "Dr. Carmelo Reyes."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "比律賓",
+            "副會頭": "Dr. Fernando Calderon.",
+            "幹事長": "Dr. Carmelo Reyes.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l008",
+          "text": "サラワク Dr. E. M. Marjoribanks.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "サラワク",
+            "Dr. E. M. Marjoribanks."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "サラワク",
+            "副會頭": "Dr. E. M. Marjoribanks.",
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l009",
+          "text": "シヤム Surgeon-General H. S. H. Prince Thavera Mongalwonse. Col. Phya Damrongbaedyakun.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "シヤム",
+            "Surgeon-General H. S. H.",
+            "Prince Thavera Mongalwonse.",
+            "Col. Phya Damrongbaedyakun."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "シヤム",
+            "副會頭": "Surgeon-General H. S. H. Prince Thavera Mongalwonse.",
+            "幹事長": "Col. Phya Damrongbaedyakun.",
+            "副幹事長": null
+          },
+          "structural_note": "同一表列副會頭文字分兩物理欄，幹事長欄在續欄下段；不將無另國名的續列當獨立國。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l010",
+          "text": "海峽植民地 The Hon’ ble Dr. A. L. Hoops. Dr. J. W. Scharff.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "海峽植民地",
+            "The Hon’ ble Dr. A. L. Hoops.",
+            "Dr. J. W. Scharff."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "海峽植民地",
+            "副會頭": "The Hon’ ble Dr. A. L. Hoops.",
+            "幹事長": "Dr. J. W. Scharff.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l011",
+          "text": "馬來聯邦 Dr. R. Dowden. Dr. A. R. Wellington.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "馬來聯邦",
+            "Dr. R. Dowden.",
+            "Dr. A. R. Wellington."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "馬來聯邦",
+            "副會頭": "Dr. R. Dowden.",
+            "幹事長": "Dr. A. R. Wellington.",
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16",
+          "structural_note": "微棕筆痕在Dowden.黑色原印句點旁上；放大可分別，不視作原印標點或可辨新字。"
+        },
+        {
+          "id": "p0010-r01-l012",
+          "text": "米合衆國 Dr. John D. Long.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "米合衆國",
+            "Dr. John D. Long."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "構成國": "米合衆國",
+            "副會頭": "Dr. John D. Long.",
+            "幹事長": null,
+            "副幹事長": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r01-l013",
+          "text": "―（16）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（16）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 16,
+          "region": "right-printed-page-16"
+        },
+        {
+          "id": "p0010-r02-l001",
+          "text": "第六回總會　開催準備",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "第六回總會　開催準備"
+          ],
+          "segment_joiner": "",
+          "structural_note": "粗體一欄，兩部分有印刷留白。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 17,
+          "region": "left-printed-page-17"
+        },
+        {
+          "id": "p0010-r02-l002",
+          "text": "第五回總會の決議に基き大正十四年東京に於て開催することゝなれるを以て會頭は先づ會則に隨ひ幹事長に秦佐八郎を副幹事長に宮川米次を指名囑托し。又政府に對し總會費用の補助金下付を申請せり。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "第五回總會の決議に基き大正十四年東京に於て開催することゝなれるを以て會頭は先づ會則",
+            "に隨ひ幹事長に秦佐八郎を副幹事長に宮川米次を指名囑托し。又政府に對し總會費用の補助金",
+            "下付を申請せり。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 17,
+          "region": "left-printed-page-17"
+        },
+        {
+          "id": "p0010-r02-l003",
+          "text": "本邦役員及び會員は第四第五の總會に鑑みこれに劣らざるの內外會員數を得又學術會議の內容を一層充實せしめ學理實際竝行緊張せる報告討議をなして我醫學の現況を外國會員に紹介し傍ら展覽會を開きて本邦の醫史、特產の醫藥器械及標本、我衞生施設及統計等を示し、且つ外來會員の交通宿泊の便宜を努め本邦特有の風光を觀せしめ以て從來の好遇に答ふる處あらんとす然れども此種の國際的學會を本邦に開催することは實は今回を以て初めとし殊に災害後復興未だ成らざる帝都に於てするを以て多大の困難に遭遇すべきは素より豫期する處なり、又少數の役員及び會員の力を以て能くすべきにあらず、政府の指導保護を受け醫藥界の協力を得べきは勿論なるも更に弘く一般の後援に待つこと大に切なりとす。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "本邦役員及び會員は第四第五の總會に鑑みこれに劣らざるの內外會員數を得又學術會議の內",
+            "容を一層充實せしめ學理實際竝行緊張せる報告討議をなして我醫學の現況を外國會員に紹介し",
+            "傍ら展覽會を開きて本邦の醫史、特產の醫藥器械及標本、我衞生施設及統計等を示し、且つ外來",
+            "會員の交通宿泊の便宜を努め本邦特有の風光を觀せしめ以て從來の好遇に答ふる處あらんとす",
+            "然れども此種の國際的學會を本邦に開催することは實は今回を以て初めとし殊に災害後復興未",
+            "だ成らざる帝都に於てするを以て多大の困難に遭遇すべきは素より豫期する處なり、又少數の",
+            "役員及び會員の力を以て能くすべきにあらず、政府の指導保護を受け醫藥界の協力を得べきは",
+            "勿論なるも更に弘く一般の後援に待つこと大に切なりとす。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 17,
+          "region": "left-printed-page-17"
+        },
+        {
+          "id": "p0010-r02-l004",
+          "text": "役員會及び在東京の各醫學會代表者の同意を得て第六回總會の組織及準備とし",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "役員會及び在東京の各醫學會代表者の同意を得て第六回總會の組織及準備とし"
+          ],
+          "segment_joiner": "",
+          "structural_note": "原印粗體，續右葉印頁18，未加句點。",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 17,
+          "region": "left-printed-page-17"
+        },
+        {
+          "id": "p0010-r02-l005",
+          "text": "―（17）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（17）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 17,
+          "region": "left-printed-page-17"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p11",
+      "label": "[11] — 印頁18–19 / Printed pp. 18–19",
+      "image_sha256": "e8cf62f9a607c68aed145bab4c3e5c31f82ca29d7996f7a26c47997dbabc07a1",
+      "state": "reviewed",
+      "note": "Right printed page 18, then left printed page 19. Paragraphs and rule clauses retain original source column segments in JSON; boundaries at physical page edges preserved. Historical handwritten date alterations do not replace the separately retained original print.",
+      "columns": [
+        {
+          "id": "p0011-r01-l001",
+          "text": "て豫定せること左の如し。",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "て豫定せること左の如し。"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l002",
+          "text": "一會期　大正十四年十月十八日（第三日曜日）より十一月七日迄とし第一週を學術會に次の二週日を勝地視察に充つ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "一會期　大正十四年十月十八日（第三日曜日）より十一月七日迄とし第一週を學術會に次",
+            "の二週日を勝地視察に充つ"
+          ],
+          "segment_joiner": "",
+          "structural_note": "The printed schedule is crossed in red; the three handwritten amendments are separately recorded as annotation units.",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l003",
+          "text": "十一日",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_segments": [
+            "十一日"
+          ],
+          "segment_joiner": "",
+          "structural_note": "旁書，原印十八日有紅線。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l004",
+          "text": "二",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_segments": [
+            "二"
+          ],
+          "segment_joiner": "",
+          "structural_note": "第三日曜日的三字旁兩條棕色斜劃，三被紅線抹過。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l005",
+          "text": "同三十一日",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_segments": [
+            "同三十一日"
+          ],
+          "segment_joiner": "",
+          "structural_note": "原印十一月七日旁筆寫更期；紅線覆該印字而未重錄為正文。",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l006",
+          "text": "一部門　左の六部に分つ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "一部門　左の六部に分つ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l007",
+          "text": "總務部（庶務、文書往復、翻譯、印刷、徽章、案內書等）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "總務部（庶務、文書往復、翻譯、印刷、徽章、案內書等）"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l008",
+          "text": "會計部",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "會計部"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l009",
+          "text": "學術部（記錄課、學會）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "學術部（記",
+            "錄課、學會）"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l010",
+          "text": "宿泊及び接待部（及交通運輸部）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "宿泊及び接待部（及交通運輸部）"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l011",
+          "text": "參觀及び遊覽部",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "參觀及び遊覽部"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l012",
+          "text": "展覽會部",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "展覽會部"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l013",
+          "text": "一役員",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "一役員"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l014",
+          "text": "總裁",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "總裁"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "position": "總裁",
+            "office_holder": null
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l015",
+          "text": "會頭 北里柴三郎",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "會頭",
+            "北里柴三郎"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "position": "會頭",
+            "office_holder": "北里柴三郎"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l016",
+          "text": "副會頭 長與又郎",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "副會頭",
+            "長與又郎"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "position": "副會頭",
+            "office_holder": "長與又郎"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l017",
+          "text": "幹事長 秦佐八郎",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "幹事長",
+            "秦佐八郎"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "position": "幹事長",
+            "office_holder": "秦佐八郎"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l018",
+          "text": "副幹事長 宮川米次",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-row",
+          "source_segments": [
+            "副幹事長",
+            "宮川米次"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "position": "副幹事長",
+            "office_holder": "宮川米次"
+          },
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l019",
+          "text": "別に名譽會頭、顧問竝に幹事を推擧す",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "別に名譽會頭、顧問竝に幹事を推擧す"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l020",
+          "text": "一會員　醫師、齒科醫竝に獸醫等を以て會員とす",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "一會員　醫師、齒科醫竝に獸醫等を以て會員とす"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l021",
+          "text": "一會費　「英貨二ポンド」とす（約貳拾圓）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "一會費　「英貨二ポンド」とす（約貳拾圓）"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r01-l022",
+          "text": "―（18）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（18）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1899,
+            295,
+            3603,
+            3110
+          ],
+          "folio": 18,
+          "region": "right-printed-page-18"
+        },
+        {
+          "id": "p0011-r02-l001",
+          "text": "一遊覽豫定地　日光、箱根、京都、奈良等",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "rule",
+          "source_segments": [
+            "一遊覽豫定地　日光、箱根、京都、奈良等"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l002",
+          "text": "一學會を左の部會に別ちて之れを行ふ",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "一學會を左の部會に別ちて之れを行ふ"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l003",
+          "text": "A 解剖學 生理學 生化學 藥理學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "A",
+            "解剖學",
+            "生理學",
+            "生化學",
+            "藥理學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l004",
+          "text": "B 病理學 微生物學 寄生蟲病 醫動物學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "B",
+            "病理學",
+            "微生物學",
+            "寄生蟲病",
+            "醫動物學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l005",
+          "text": "C 內科學 熱帶病學 神經科學 小兒科學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "C",
+            "內科學",
+            "熱帶病學",
+            "神經科學",
+            "小兒科學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l006",
+          "text": "D 外科學 皮膚科學 婦人科學 眼科學 花柳病學 齒科學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "D",
+            "外科學",
+            "皮膚科學",
+            "婦人科學",
+            "眼科學",
+            "花柳病學",
+            "齒科學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l007",
+          "text": "E 衞生學 社會醫學 流行病學 學校衞生學 統計學 海港檢疫學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "E",
+            "衞生學",
+            "社會醫學",
+            "流行病學",
+            "學校衞生學",
+            "統計學",
+            "海港檢疫學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l008",
+          "text": "F 獸醫學",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "list-row",
+          "source_segments": [
+            "F",
+            "獸醫學"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        },
+        {
+          "id": "p0011-r02-l009",
+          "text": "―（19）―",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "page-number",
+          "source_segments": [
+            "―（19）―"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            315,
+            295,
+            2027,
+            3110
+          ],
+          "folio": 19,
+          "region": "left-printed-page-19"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p12",
+      "label": "[12] — 空白背面、日文入會申込書 / Blank verso and Japanese membership application",
+      "image_sha256": "a08f5dfefd3d5c2587dfa3c2676085613c319298d27c824ab8deffc0f8ab8e4e",
+      "state": "reviewed",
+      "note": "Right blank verso shows mirror reverse of p. 19, not new text. Left Japanese application form; blanks not imputed.",
+      "columns": [
+        {
+          "id": "p0012-r02-l001",
+          "text": "入會申込書",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "入會申込書"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l002",
+          "text": "極東熱帶醫學會會則に遵ひ貴會へ入會致度此段入會金相添へ申込み候也",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "極東熱帶醫學會會則に遵ひ貴會へ入會致度此",
+            "段入會金相添へ申込み候也"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l003",
+          "text": "大正十　年　月　日",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "大正十　年　月　日"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "era": "大正十",
+            "year_suffix": null,
+            "month": null,
+            "day": null
+          },
+          "structural_note": "原印十之後、月日前俱留空，未填日期。",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l004",
+          "text": "住所",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "住所"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "住所",
+            "value_observed": null
+          },
+          "structural_note": "原印空白欄，未填資料。",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l005",
+          "text": "官職學位",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "官職學位"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "官職學位",
+            "value_observed": null
+          },
+          "structural_note": "原印空白欄，未填資料。",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l006",
+          "text": "氏名",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "氏名"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "氏名",
+            "value_observed": null
+          },
+          "structural_note": "原印空白欄，未填資料。",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l007",
+          "text": "極東熱帶醫學會第六回總會",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "極東熱帶醫學會第六回總會"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l008",
+          "text": "副幹事長　宮川米次　殿",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "副幹事長　宮川米次　殿"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l009",
+          "text": "事務所",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "事務所"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l010",
+          "text": "東京市芝區白金臺町 傳染病硏究所內",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "東京市芝區白金臺町",
+            "傳染病硏究所內"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l011",
+          "text": "（電話一一、一二 高輪一三、一四）",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "（電話一一、一二",
+            "高輪一三、一四）"
+          ],
+          "segment_joiner": " ",
+          "structural_note": "兩欄實見字樣，保留各欄的印刷數字及逗號，不重組／推補現代電話。",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        },
+        {
+          "id": "p0012-r02-l012",
+          "text": "第六回極東熱帶醫學會",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "第六回極東熱帶醫學會"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            289,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-Japanese-application-form"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p13",
+      "label": "[13] — 英文申請表、刊記 / English membership application and imprint",
+      "image_sha256": "1bf5dba9cf253b917ada74b51adb7f41b8a97ec0ea071b9c29a96e68262401e9",
+      "state": "reviewed",
+      "note": "Right unfilled English membership form, left printed institutional imprint; dotted fields remain unfilled.",
+      "columns": [
+        {
+          "id": "p0013-r01-l001",
+          "text": "FAR EASTERN ASSOCIATION OF TROPICAL MEDICINE.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "FAR EASTERN ASSOCIATION OF",
+            "TROPICAL MEDICINE."
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l002",
+          "text": "TO THE HONORARY SECRETARY FOR VI CONGRESS.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "TO THE HONORARY SECRETARY",
+            "FOR VI CONGRESS."
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l003",
+          "text": "Dr. Y. Miyagawa.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Dr. Y. Miyagawa."
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l004",
+          "text": "I. Full Christian and Surname.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "I.",
+            "Full Christian and Surname."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "label": "Full Christian and Surname.",
+            "value_observed": null
+          },
+          "structural_note": "Printed I., dotted unfilled writing line, the centered label below it.",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l005",
+          "text": "hereby apply to be elected a member of the Far Eastern Association of Tropical Medicine, and I agree to pay the subscription, and to abide by the Articles and Bylaws of the Association for the time being in force.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "hereby apply to be elected a member of the Far",
+            "Eastern Association of Tropical Medicine, and I",
+            "agree to pay the subscription, and to abide by the",
+            "Articles and Bylaws of the Association for the",
+            "time being in force."
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l006",
+          "text": "Signature",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Signature"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "Signature",
+            "value_observed": null
+          },
+          "structural_note": "1 printed dotted writing line(s), unfilled.",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l007",
+          "text": "Tiles",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Tiles"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "Tiles",
+            "value_observed": null
+          },
+          "structural_note": "1 printed dotted writing line(s), unfilled.",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l008",
+          "text": "Address",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Address"
+          ],
+          "segment_joiner": "",
+          "table_cells": {
+            "label": "Address",
+            "value_observed": null,
+            "continuation_line": null
+          },
+          "structural_note": "2 printed dotted writing line(s), unfilled.",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l009",
+          "text": "Dated, 192 .",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 12,
+              "reading": "192 .",
+              "candidates": [
+                "192"
+              ],
+              "reason": "192後隔末碼空位有孤立小深墨點，略高於數字基線，可為原印句點也可能為墨點；只小點身分待核。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Dated,",
+            "192 ."
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "label": "Dated,",
+            "year_prefix": "192",
+            "date_observed": null,
+            "year_suffix": null,
+            "trailing_mark_observed": "."
+          },
+          "structural_note": "Dated,後印長點線，日期未填；192後留空白年末碼，另見小點，來源未定。",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r01-l010",
+          "text": "Additional forms of Application for Membership, may be had on application to the Honorary Secretary of the country in which the applicant resides, or to the General Secretary, Dr. O. Deggeller, Weltevreden, Java.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "Additional forms of Application for Membership, may",
+            "be had on application to the Honorary Secretary of the",
+            "country in which the applicant resides, or to the General",
+            "Secretary, Dr. O. Deggeller, Weltevreden, Java."
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            1902,
+            295,
+            3603,
+            3110
+          ],
+          "region": "right-English-application-form"
+        },
+        {
+          "id": "p0013-r02-l001",
+          "text": "東京市芝區白金臺町",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "東京市芝區白金臺町"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            239,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-imprint"
+        },
+        {
+          "id": "p0013-r02-l002",
+          "text": "傳染病硏究所內",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "傳染病硏究所內"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            239,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-imprint"
+        },
+        {
+          "id": "p0013-r02-l003",
+          "text": "極東熱帶醫學會事務所",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "極東熱帶醫學會事務所"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            239,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-imprint"
+        },
+        {
+          "id": "p0013-r02-l004",
+          "text": "電話高輪一一、一二、一三",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "電話高輪一一、一二、一三"
+          ],
+          "segment_joiner": "",
+          "source_region_bbox": [
+            239,
+            295,
+            1999,
+            3110
+          ],
+          "region": "left-imprint"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/5b784b61-4387-32a1-76a2-f5a437b015a1/canvas/p14",
+      "label": "[14] — 空白封底 / Blank back cover",
+      "image_sha256": "40cdcf643eac4e00029a68611769baf56c1f44c41b213fad7ffaea1652d34ab8",
+      "state": "reviewed-blank",
+      "note": "No independent text observed; blank back cover retained in the source inventory.",
+      "columns": []
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25134940",
+  "concept_doi": "10.5281/zenodo.25134939"
+}
